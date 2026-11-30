@@ -206,6 +206,9 @@
   @media(min-width:1100px){ .teach-grid.three{grid-template-columns:1fr 1fr 1fr} }
   @media(min-width:920px) and (max-width:1099px){ .teach-grid.three .teach-card:nth-child(3){grid-column:1/-1} }
   @media(min-width:920px){ .teach-grid:not(.three) > .teach-card:last-child:nth-child(odd){grid-column:1/-1} }
+  /* groups of cards in "Research and capability" (draft _19) */
+  .research-group{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:3rem}
+  .research-group + .teach-grid{margin-top:1.2rem}
 
   /* ---------- PUBLICATIONS ---------- */
   .refs{margin-top:2.6rem}
@@ -556,7 +559,20 @@
   <div class="wrap">
     <p class="eyebrow reveal">Research and capability</p>
     <h2 class="h2 reveal">From plasma physics to Earth observation.</h2>
-    <div class="teach-grid">
+    <p class="research-group mono reveal">Plasma CFD · thermal arcs and cold plasma jets</p>
+    <div class="teach-grid three">
+    <div class="teach-card reveal">
+      <span class="teach-tag mono">Capability · thermal plasma</span>
+      <h3>Case Study: Thermal Plasma — A Free-Burning Argon Arc in Two Codes</h3>
+      <p>
+        A 200&nbsp;A argon arc across a 10&nbsp;mm gap, solved in Ansys CFX and in OpenFOAM on the same meshes:
+        the two codes agree within 2.5&nbsp;%, and both place the benchmark experiment's measured isotherms
+        within 0.27&nbsp;mm on average.
+      </p>
+      <div class="btn-row">
+        <a class="btn" href="https://ckleanth.github.io/Thermal_Plasma/" target="_blank" rel="noopener">See the arc study <span class="arr">↗</span></a>
+      </div>
+    </div>
     <div class="teach-card reveal">
       <span class="teach-tag mono">Research results · plasma CFD</span>
       <h3>Simulating a Cold Plasma Jet</h3>
@@ -579,6 +595,9 @@
         <a class="btn" href="https://ckleanth.github.io/Plasma_CFD/" target="_blank" rel="noopener">Read the development <span class="arr">↗</span></a>
       </div>
     </div>
+    </div>
+    <p class="research-group mono reveal">Vehicles, impact, flight and Earth observation</p>
+    <div class="teach-grid">
     <div class="teach-card reveal">
       <span class="teach-tag mono">Vehicle dynamics · work in progress</span>
       <h3>A Track Car Designed from the Ground Up</h3>
